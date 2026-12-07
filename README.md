@@ -1,5 +1,5 @@
 # Ex02 Django ORM Web Application
-## Date: 
+## Date: 26/11/2026
 
 ## AIM
 To develop a Django application to store and retrieve food delivery restaurant data from a food delivery website/database such as Swiggy or Zomato using Object Relational Mapping (ORM).
@@ -41,13 +41,14 @@ class Restaurant(models.Model):
 
 class RestaurantAdmin(admin.ModelAdmin):
     list_display = ('rid', 'rname', 'location', 'cuisine', 'rating')
+    
 '''
 
 
 
 ## OUTPUT
 
-![alt text](<Screenshot 2026-11-25 195703.png>)
+![alt text](<siva R.jpeg>)
 
 
 ## RESULT
