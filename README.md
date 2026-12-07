@@ -1,5 +1,5 @@
 # Ex02 Django ORM Web Application
-## Date: 26/11/2026
+## Date: 28/11/2026
 
 ## AIM
 To develop a Django application to store and retrieve food delivery restaurant data from a food delivery website/database such as Swiggy or Zomato using Object Relational Mapping (ORM).
